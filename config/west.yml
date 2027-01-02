@@ -1,3 +1,4 @@
+
 manifest:
   remotes:
     - name: zmkfirmware
@@ -49,7 +50,8 @@ manifest:
     - name: zmk-module-runtime-input-processor
       remote: cormoran
       revision: zmk-v0.3.0.0
+    - name: zmk-module-ble-management
+      remote: cormoran
+      revision: zmk-v0.3.0.0
   self:
     path: config
-
-    
